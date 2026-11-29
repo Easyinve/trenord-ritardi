@@ -1,5 +1,5 @@
 mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritardo_oltre_15,irregolari,indice,copertura_pct,indennizzo
-2026-11,01,Novara-Milano-Treviglio,20,1401,1358,8,15,29,52,3.83,96.9,no
+2026-11,01,Novara-Milano-Treviglio,20,1402,1359,8,15,29,52,3.83,96.9,no
 2026-11,02,Saronno-Seregno-Milano-Albairate,20,2271,2246,47,119,23,189,8.41,98.9,no
 2026-11,03,Domodossola-Gallarate-Milano,20,866,828,5,2,22,29,3.5,95.6,no
 2026-11,04,P.to Ceresio-Varese-Gallarate-Milano,20,734,710,9,3,19,31,4.37,96.7,no
@@ -32,7 +32,7 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-11,31,Como-Saronno-Milano,20,1283,1270,43,11,12,66,5.2,99.0,no
 2026-11,32,Novara-Saronno-Milano,20,685,678,23,22,15,60,8.85,99.0,no
 2026-11,33,Asso-Seveso-Milano,20,1008,1000,36,14,52,102,10.2,99.2,si
-2026-11,34,Brescia-Iseo-Edolo,20,1285,1251,36,37,59,132,10.55,97.4,si
+2026-11,34,Brescia-Iseo-Edolo,20,1286,1252,36,38,59,133,10.62,97.4,si
 2026-11,35,Malpensa-Milano,20,2831,2790,65,108,25,198,7.1,98.6,no
 2026-11,36,"Saronno-Milano-Lodi (S1, S3, S12)",20,3711,3655,177,125,43,345,9.44,98.5,no
 2026-11,37,"Mariano/Camnago-Seveso-Milano (S2, S4)",20,2248,2215,77,51,46,174,7.86,98.5,no
@@ -40,4 +40,4 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-11,40,Treviglio-Milano Passante-Varese,20,1481,1425,18,28,28,74,5.19,96.2,no
 2026-11,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",20,2476,1712,35,38,12,85,4.96,69.1,no
 2026-11,n.d.,Direttrice non indicata,20,149,60,1,0,1,2,3.33,40.3,no
-2026-11,Tot,Totale servizio Trenord (abbonamento IVOL),20,45769,43660,915,940,1052,2907,6.66,95.4,no
+2026-11,Tot,Totale servizio Trenord (abbonamento IVOL),20,45771,43662,915,941,1052,2908,6.66,95.4,no
