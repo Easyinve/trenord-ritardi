@@ -1,43 +1,43 @@
 mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritardo_oltre_15,irregolari,indice,copertura_pct,indennizzo
-2026-11,01,Novara-Milano-Treviglio,21,1457,1414,8,15,29,52,3.68,97.0,no
-2026-11,02,Saronno-Seregno-Milano-Albairate,21,2354,2329,47,121,23,191,8.2,98.9,no
-2026-11,03,Domodossola-Gallarate-Milano,21,902,859,5,2,23,30,3.49,95.2,no
-2026-11,04,P.to Ceresio-Varese-Gallarate-Milano,21,762,738,9,3,19,31,4.2,96.9,no
+2026-11,01,Novara-Milano-Treviglio,21,1459,1416,8,15,29,52,3.67,97.1,no
+2026-11,02,Saronno-Seregno-Milano-Albairate,21,2358,2333,47,121,23,191,8.19,98.9,no
+2026-11,03,Domodossola-Gallarate-Milano,21,904,860,5,2,23,30,3.49,95.1,no
+2026-11,04,P.to Ceresio-Varese-Gallarate-Milano,21,763,739,9,3,19,31,4.19,96.9,no
 2026-11,05,Luino-Gallarate-Milano,21,617,585,5,1,42,48,8.21,94.8,no
-2026-11,06,Chiasso-Como-Monza-Milano,21,2050,1973,37,25,39,101,5.12,96.2,no
-2026-11,07,Tirano-Sondrio-Lecco-Milano,21,1444,1393,16,49,51,116,8.33,96.5,no
+2026-11,06,Chiasso-Como-Monza-Milano,21,2054,1977,37,25,39,101,5.11,96.3,no
+2026-11,07,Tirano-Sondrio-Lecco-Milano,21,1445,1394,16,49,51,116,8.32,96.5,no
 2026-11,08,Lecco-Molteno-Monza-Milano,21,1260,1211,13,9,16,38,3.14,96.1,no
-2026-11,09,Chiavenna-Colico,21,642,617,3,2,13,18,2.92,96.1,no
-2026-11,10,Lecco-Molteno-Como,18,390,375,0,2,2,4,1.07,96.2,no
-2026-11,11,Lecco-Bergamo-Brescia,21,1398,1342,6,12,22,40,2.98,96.0,no
-2026-11,12,Bergamo-Carnate-Milano,21,846,826,9,4,20,33,4.0,97.6,no
-2026-11,13,Seregno-Carnate (fuori dalla tabella Trenord),18,516,495,6,0,2,8,1.62,95.9,no
-2026-11,14,Bergamo-Treviglio,21,648,624,10,6,6,22,3.53,96.3,no
-2026-11,15,Bergamo-Pioltello-Milano,21,921,894,10,19,32,61,6.82,97.1,no
-2026-11,16,Cremona-Treviglio,21,704,677,7,3,12,22,3.25,96.2,no
-2026-11,17,Verona-Brescia-Treviglio-Milano,21,1471,1424,13,14,57,84,5.9,96.8,no
-2026-11,18,Brescia-Piadena-Parma,21,677,651,5,19,34,58,8.91,96.2,no
-2026-11,19,Brescia-Cremona,21,644,620,3,2,7,12,1.94,96.3,no
+2026-11,09,Chiavenna-Colico,21,643,618,3,2,13,18,2.91,96.1,no
+2026-11,10,Lecco-Molteno-Como,18,392,377,0,2,2,4,1.06,96.2,no
+2026-11,11,Lecco-Bergamo-Brescia,21,1399,1343,6,12,22,40,2.98,96.0,no
+2026-11,12,Bergamo-Carnate-Milano,21,848,828,9,4,20,33,3.99,97.6,no
+2026-11,13,Seregno-Carnate (fuori dalla tabella Trenord),18,517,496,6,0,2,8,1.61,95.9,no
+2026-11,14,Bergamo-Treviglio,21,649,625,10,6,6,22,3.52,96.3,no
+2026-11,15,Bergamo-Pioltello-Milano,21,922,894,10,19,32,61,6.82,97.0,no
+2026-11,16,Cremona-Treviglio,21,705,678,7,3,12,22,3.24,96.2,no
+2026-11,17,Verona-Brescia-Treviglio-Milano,21,1474,1427,13,14,58,85,5.96,96.8,no
+2026-11,18,Brescia-Piadena-Parma,21,678,652,5,19,34,58,8.9,96.2,no
+2026-11,19,Brescia-Cremona,21,646,622,3,2,7,12,1.93,96.3,no
 2026-11,20,Mantova-Cremona-Lodi-Milano,21,786,737,4,16,41,61,8.28,93.8,no
-2026-11,21,Piacenza-Lodi-Milano,21,710,689,16,10,27,53,7.69,97.0,no
-2026-11,22,Alessandria-Pavia-Milano,21,2031,1931,51,82,45,178,9.22,95.1,no
-2026-11,23,Stradella-Pavia-Milano,21,510,497,3,8,33,44,8.85,97.5,no
-2026-11,24,Pavia-Codogno,21,538,520,10,6,11,27,5.19,96.7,no
-2026-11,25,Alessandria-Mortara-Milano,21,913,874,14,10,45,69,7.89,95.7,no
+2026-11,21,Piacenza-Lodi-Milano,21,711,690,16,10,27,53,7.68,97.0,no
+2026-11,22,Alessandria-Pavia-Milano,21,2033,1933,51,82,45,178,9.21,95.1,no
+2026-11,23,Stradella-Pavia-Milano,21,511,498,3,8,33,44,8.84,97.5,no
+2026-11,24,Pavia-Codogno,21,539,521,10,6,11,27,5.18,96.7,no
+2026-11,25,Alessandria-Mortara-Milano,21,915,876,14,10,45,69,7.88,95.7,no
 2026-11,26,Mortara-Novara,21,183,175,8,0,4,12,6.86,95.6,no
-2026-11,27,Pavia-Torreberetti-Alessandria,21,545,515,13,9,14,36,6.99,94.5,no
-2026-11,28,Pavia-Mortara-Vercelli,21,578,542,12,12,14,38,7.01,93.8,no
+2026-11,27,Pavia-Torreberetti-Alessandria,21,546,516,13,9,14,36,6.98,94.5,no
+2026-11,28,Pavia-Mortara-Vercelli,21,579,543,12,12,14,38,7.0,93.8,no
 2026-11,29,Voghera-Piacenza,18,100,95,0,0,1,1,1.05,95.0,no
-2026-11,30,Laveno-Varese-Saronno-Milano,21,1757,1736,51,16,74,141,8.12,98.8,no
-2026-11,31,Como-Saronno-Milano,21,1335,1317,44,11,12,67,5.09,98.7,no
-2026-11,32,Novara-Saronno-Milano,21,712,703,23,22,15,60,8.53,98.7,no
-2026-11,33,Asso-Seveso-Milano,21,1041,1032,36,14,54,104,10.08,99.1,si
-2026-11,34,Brescia-Iseo-Edolo,21,1335,1301,38,43,61,142,10.91,97.5,si
-2026-11,35,Malpensa-Milano,21,2952,2910,65,109,26,200,6.87,98.6,no
-2026-11,36,"Saronno-Milano-Lodi (S1, S3, S12)",21,3855,3796,187,130,45,362,9.54,98.5,no
-2026-11,37,"Mariano/Camnago-Seveso-Milano (S2, S4)",21,2329,2298,80,53,47,180,7.83,98.7,no
-2026-11,39,Lecco-Carnate-Milano,21,1333,1290,22,44,22,88,6.82,96.8,no
-2026-11,40,Treviglio-Milano Passante-Varese,21,1541,1484,18,28,28,74,4.99,96.3,no
-2026-11,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",21,2570,1780,37,40,12,89,5.0,69.3,no
+2026-11,30,Laveno-Varese-Saronno-Milano,21,1762,1740,51,16,74,141,8.1,98.8,no
+2026-11,31,Como-Saronno-Milano,21,1337,1319,44,11,12,67,5.08,98.7,no
+2026-11,32,Novara-Saronno-Milano,21,713,704,23,22,15,60,8.52,98.7,no
+2026-11,33,Asso-Seveso-Milano,21,1042,1033,36,14,54,104,10.07,99.1,si
+2026-11,34,Brescia-Iseo-Edolo,21,1338,1304,38,43,61,142,10.89,97.5,si
+2026-11,35,Malpensa-Milano,21,2956,2914,65,109,26,200,6.86,98.6,no
+2026-11,36,"Saronno-Milano-Lodi (S1, S3, S12)",21,3861,3802,189,130,45,364,9.57,98.5,no
+2026-11,37,"Mariano/Camnago-Seveso-Milano (S2, S4)",21,2333,2302,80,53,47,180,7.82,98.7,no
+2026-11,39,Lecco-Carnate-Milano,21,1335,1292,22,44,22,88,6.81,96.8,no
+2026-11,40,Treviglio-Milano Passante-Varese,21,1543,1486,18,28,28,74,4.98,96.3,no
+2026-11,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",21,2575,1784,37,40,12,89,4.99,69.3,no
 2026-11,n.d.,Direttrice non indicata,21,155,63,1,0,1,2,3.17,40.6,no
-2026-11,Tot,Totale servizio Trenord (abbonamento IVOL),21,47512,45332,945,971,1081,2997,6.61,95.4,no
+2026-11,Tot,Totale servizio Trenord (abbonamento IVOL),21,47586,45402,947,971,1082,3000,6.61,95.4,no
