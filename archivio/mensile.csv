@@ -4,8 +4,8 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-11,03,Domodossola-Gallarate-Milano,20,886,847,5,2,22,29,3.42,95.6,no
 2026-11,04,P.to Ceresio-Varese-Gallarate-Milano,20,746,722,9,3,19,31,4.29,96.8,no
 2026-11,05,Luino-Gallarate-Milano,20,606,575,3,0,41,44,7.65,94.9,no
-2026-11,06,Chiasso-Como-Monza-Milano,20,2004,1927,36,25,37,98,5.09,96.2,no
-2026-11,07,Tirano-Sondrio-Lecco-Milano,20,1416,1366,16,49,51,116,8.49,96.5,no
+2026-11,06,Chiasso-Como-Monza-Milano,21,2005,1928,36,25,37,98,5.08,96.2,no
+2026-11,07,Tirano-Sondrio-Lecco-Milano,21,1417,1367,16,49,51,116,8.49,96.5,no
 2026-11,08,Lecco-Molteno-Monza-Milano,20,1230,1181,13,9,16,38,3.22,96.0,no
 2026-11,09,Chiavenna-Colico,20,627,602,3,0,13,16,2.66,96.0,no
 2026-11,10,Lecco-Molteno-Como,17,384,369,0,2,2,4,1.08,96.1,no
@@ -15,12 +15,12 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-11,14,Bergamo-Treviglio,20,634,610,10,6,6,22,3.61,96.2,no
 2026-11,15,Bergamo-Pioltello-Milano,20,892,871,10,19,32,61,7.0,97.6,no
 2026-11,16,Cremona-Treviglio,20,687,661,7,3,12,22,3.33,96.2,no
-2026-11,17,Verona-Brescia-Treviglio-Milano,21,1442,1395,13,14,57,84,6.02,96.7,no
-2026-11,18,Brescia-Piadena-Parma,20,662,636,4,19,32,55,8.65,96.1,no
+2026-11,17,Verona-Brescia-Treviglio-Milano,21,1443,1396,13,14,57,84,6.02,96.7,no
+2026-11,18,Brescia-Piadena-Parma,21,663,637,4,19,33,56,8.79,96.1,no
 2026-11,19,Brescia-Cremona,20,631,607,3,2,7,12,1.98,96.2,no
 2026-11,20,Mantova-Cremona-Lodi-Milano,20,767,720,4,16,39,59,8.19,93.9,no
-2026-11,21,Piacenza-Lodi-Milano,20,694,673,14,10,26,50,7.43,97.0,no
-2026-11,22,Alessandria-Pavia-Milano,20,1992,1892,50,77,44,171,9.04,95.0,no
+2026-11,21,Piacenza-Lodi-Milano,21,695,674,14,10,26,50,7.42,97.0,no
+2026-11,22,Alessandria-Pavia-Milano,21,1994,1894,50,77,44,171,9.03,95.0,no
 2026-11,23,Stradella-Pavia-Milano,20,502,489,2,8,33,43,8.79,97.4,no
 2026-11,24,Pavia-Codogno,20,529,512,9,3,11,23,4.49,96.8,no
 2026-11,25,Alessandria-Mortara-Milano,20,894,855,14,10,44,68,7.95,95.6,no
@@ -33,11 +33,11 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-11,32,Novara-Saronno-Milano,20,695,688,23,22,15,60,8.72,99.0,no
 2026-11,33,Asso-Seveso-Milano,20,1019,1011,36,14,52,102,10.09,99.2,si
 2026-11,34,Brescia-Iseo-Edolo,20,1309,1275,38,42,60,140,10.98,97.4,si
-2026-11,35,Malpensa-Milano,21,2887,2846,65,109,25,199,6.99,98.6,no
-2026-11,36,"Saronno-Milano-Lodi (S1, S3, S12)",20,3767,3709,177,128,43,348,9.38,98.5,no
+2026-11,35,Malpensa-Milano,21,2888,2846,65,109,25,199,6.99,98.5,no
+2026-11,36,"Saronno-Milano-Lodi (S1, S3, S12)",21,3770,3712,177,128,43,348,9.38,98.5,no
 2026-11,37,"Mariano/Camnago-Seveso-Milano (S2, S4)",21,2276,2245,77,51,47,175,7.8,98.6,no
-2026-11,39,Lecco-Carnate-Milano,20,1303,1260,22,44,22,88,6.98,96.7,no
-2026-11,40,Treviglio-Milano Passante-Varese,20,1511,1454,18,28,28,74,5.09,96.2,no
-2026-11,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",20,2508,1736,35,38,12,85,4.9,69.2,no
-2026-11,n.d.,Direttrice non indicata,20,150,60,1,0,1,2,3.33,40.0,no
-2026-11,Tot,Totale servizio Trenord (abbonamento IVOL),21,46483,44351,919,952,1063,2934,6.62,95.4,no
+2026-11,39,Lecco-Carnate-Milano,21,1304,1261,22,44,22,88,6.98,96.7,no
+2026-11,40,Treviglio-Milano Passante-Varese,21,1513,1456,18,28,28,74,5.08,96.2,no
+2026-11,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",21,2512,1739,35,38,12,85,4.89,69.2,no
+2026-11,n.d.,Direttrice non indicata,21,152,62,1,0,1,2,3.23,40.8,no
+2026-11,Tot,Totale servizio Trenord (abbonamento IVOL),21,46503,44369,919,952,1064,2935,6.61,95.4,no
