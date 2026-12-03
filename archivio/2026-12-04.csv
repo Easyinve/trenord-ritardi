@@ -1,0 +1,2 @@
+data,codice,numero,linea,categoria,direttrice,origine,destinazione,partenza_prev,arrivo_prev,stato,cancellato,fermate,fermate_cancellate,ritardo,ritardo_max,arrivato,ha_dati,avvisi,primo_rilevamento,ultimo_rilevamento
+2026-12-04,102246,2246,RE_2,RE,D012,BERGAMO,MILANO LAMBRATE,22:07:00,22:44:00,A,0,3,0,1,1,1,1,,2026-12-04T00:31:09+01:00,2026-12-04T00:31:09+01:00
