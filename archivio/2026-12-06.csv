@@ -1,0 +1,2 @@
+data,codice,numero,linea,categoria,direttrice,origine,destinazione,partenza_prev,arrivo_prev,stato,cancellato,fermate,fermate_cancellate,ritardo,ritardo_max,arrivato,ha_dati,avvisi,primo_rilevamento,ultimo_rilevamento
+2026-12-06,124379,24379,S13,S13,D019,MILANO BOVISA POLITECNICO,PAVIA,22:25:00,23:21:00,A,0,13,0,-3,4,1,1,,2026-12-06T00:01:32+01:00,2026-12-06T00:01:32+01:00
