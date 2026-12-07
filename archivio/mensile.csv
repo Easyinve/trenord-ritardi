@@ -57,7 +57,7 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-12,14,Bergamo-Treviglio,6,198,198,16,1,4,21,10.61,100.0,si
 2026-12,15,Bergamo-Pioltello-Milano,7,263,261,18,8,9,35,13.41,99.2,si
 2026-12,16,Cremona-Treviglio,6,208,203,23,1,15,39,19.21,97.6,si
-2026-12,17,Verona-Brescia-Treviglio-Milano,7,444,437,33,8,25,66,15.1,98.4,si
+2026-12,17,Verona-Brescia-Treviglio-Milano,7,445,438,33,8,25,66,15.07,98.4,si
 2026-12,18,Brescia-Piadena-Parma,6,200,196,21,10,8,39,19.9,98.0,si
 2026-12,19,Brescia-Cremona,6,191,191,14,2,6,22,11.52,100.0,si
 2026-12,20,Mantova-Cremona-Lodi-Milano,7,227,223,19,1,16,36,16.14,98.2,si
@@ -80,6 +80,6 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-12,37,"Mariano/Camnago-Seveso-Milano (S2, S4)",7,682,679,89,24,17,130,19.15,99.6,si
 2026-12,39,Lecco-Carnate-Milano,6,403,401,37,7,5,49,12.22,99.5,si
 2026-12,40,Treviglio-Milano Passante-Varese,7,462,459,41,10,20,71,15.47,99.4,si
-2026-12,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",7,791,603,57,32,6,95,15.75,76.2,si
+2026-12,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",7,792,603,57,32,6,95,15.75,76.1,si
 2026-12,n.d.,Direttrice non indicata,7,52,19,1,0,1,2,10.53,36.5,si
-2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),7,14141,13754,1387,353,435,2175,15.81,97.3,si
+2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),7,14143,13755,1387,353,435,2175,15.81,97.3,si
