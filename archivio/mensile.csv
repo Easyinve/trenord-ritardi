@@ -41,7 +41,7 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-11,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",21,2644,1839,37,41,12,90,4.89,69.6,no
 2026-11,n.d.,Direttrice non indicata,21,158,63,1,0,1,2,3.17,39.9,no
 2026-11,Tot,Totale servizio Trenord (abbonamento IVOL),21,48979,46774,964,992,1107,3063,6.55,95.5,no
-2026-12,01,Novara-Milano-Treviglio,8,576,574,48,17,19,84,14.63,99.7,si
+2026-12,01,Novara-Milano-Treviglio,8,577,575,48,17,19,84,14.61,99.7,si
 2026-12,02,Saronno-Seregno-Milano-Albairate,8,895,894,106,34,7,147,16.44,99.9,si
 2026-12,03,Domodossola-Gallarate-Milano,8,355,351,27,0,3,30,8.55,98.9,no
 2026-12,04,P.to Ceresio-Varese-Gallarate-Milano,8,300,299,22,2,3,27,9.03,99.7,no
@@ -82,4 +82,4 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-12,40,Treviglio-Milano Passante-Varese,8,612,609,43,12,22,77,12.64,99.5,si
 2026-12,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",9,1030,776,58,34,7,99,12.76,75.3,si
 2026-12,n.d.,Direttrice non indicata,8,71,29,3,0,2,5,17.24,40.8,si
-2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),9,18543,18029,1472,446,537,2455,13.62,97.2,si
+2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),9,18544,18030,1472,446,537,2455,13.62,97.2,si
