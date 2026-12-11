@@ -41,46 +41,46 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-11,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",21,2644,1839,37,41,12,90,4.89,69.6,no
 2026-11,n.d.,Direttrice non indicata,21,158,63,1,0,1,2,3.17,39.9,no
 2026-11,Tot,Totale servizio Trenord (abbonamento IVOL),21,48979,46774,964,992,1107,3063,6.55,95.5,no
-2026-12,01,Novara-Milano-Treviglio,11,731,728,49,18,21,88,12.09,99.6,si
-2026-12,02,Saronno-Seregno-Milano-Albairate,11,1177,1176,108,36,7,151,12.84,99.9,si
-2026-12,03,Domodossola-Gallarate-Milano,11,455,450,27,0,6,33,7.33,98.9,no
-2026-12,04,P.to Ceresio-Varese-Gallarate-Milano,11,386,385,22,2,3,27,7.01,99.7,no
-2026-12,05,Luino-Gallarate-Milano,11,311,304,15,0,18,33,10.86,97.7,si
-2026-12,06,Chiasso-Como-Monza-Milano,11,1122,1103,44,17,21,82,7.43,98.3,no
-2026-12,07,Tirano-Sondrio-Lecco-Milano,11,725,720,32,11,18,61,8.47,99.3,no
+2026-12,01,Novara-Milano-Treviglio,11,733,730,49,18,21,88,12.05,99.6,si
+2026-12,02,Saronno-Seregno-Milano-Albairate,11,1179,1178,108,36,7,151,12.82,99.9,si
+2026-12,03,Domodossola-Gallarate-Milano,11,456,451,27,0,6,33,7.32,98.9,no
+2026-12,04,P.to Ceresio-Varese-Gallarate-Milano,11,387,386,22,2,3,27,6.99,99.7,no
+2026-12,05,Luino-Gallarate-Milano,11,313,306,15,0,18,33,10.78,97.8,si
+2026-12,06,Chiasso-Como-Monza-Milano,11,1127,1108,44,17,21,82,7.4,98.3,no
+2026-12,07,Tirano-Sondrio-Lecco-Milano,11,726,721,32,11,18,61,8.46,99.3,no
 2026-12,08,Lecco-Molteno-Monza-Milano,11,627,622,36,3,5,44,7.07,99.2,no
-2026-12,09,Chiavenna-Colico,11,323,319,16,0,5,21,6.58,98.8,no
+2026-12,09,Chiavenna-Colico,11,324,320,16,0,5,21,6.56,98.8,no
 2026-12,10,Lecco-Molteno-Como,9,189,188,18,6,6,30,15.96,99.5,si
 2026-12,11,Lecco-Bergamo-Brescia,11,701,701,36,4,2,42,5.99,100.0,no
-2026-12,12,Bergamo-Carnate-Milano,11,426,425,12,0,9,21,4.94,99.8,no
-2026-12,13,Seregno-Carnate (fuori dalla tabella Trenord),9,245,242,26,0,2,28,11.57,98.8,si
-2026-12,14,Bergamo-Treviglio,11,343,343,18,1,6,25,7.29,100.0,no
-2026-12,15,Bergamo-Pioltello-Milano,11,469,466,20,8,16,44,9.44,99.4,no
-2026-12,16,Cremona-Treviglio,11,355,350,23,1,19,43,12.29,98.6,si
-2026-12,17,Verona-Brescia-Treviglio-Milano,11,755,747,33,8,33,74,9.91,98.9,no
-2026-12,18,Brescia-Piadena-Parma,11,338,333,21,13,9,43,12.91,98.5,si
-2026-12,19,Brescia-Cremona,11,321,321,14,2,9,25,7.79,100.0,no
+2026-12,12,Bergamo-Carnate-Milano,11,428,427,12,0,9,21,4.92,99.8,no
+2026-12,13,Seregno-Carnate (fuori dalla tabella Trenord),9,246,243,26,0,2,28,11.52,98.8,si
+2026-12,14,Bergamo-Treviglio,11,344,344,18,1,6,25,7.27,100.0,no
+2026-12,15,Bergamo-Pioltello-Milano,11,470,465,20,8,16,44,9.46,98.9,no
+2026-12,16,Cremona-Treviglio,11,357,352,23,1,19,43,12.22,98.6,si
+2026-12,17,Verona-Brescia-Treviglio-Milano,11,758,750,33,8,34,75,10.0,98.9,si
+2026-12,18,Brescia-Piadena-Parma,11,339,334,21,13,9,43,12.87,98.5,si
+2026-12,19,Brescia-Cremona,11,323,323,14,2,9,25,7.74,100.0,no
 2026-12,20,Mantova-Cremona-Lodi-Milano,11,390,380,19,2,24,45,11.84,97.4,si
-2026-12,21,Piacenza-Lodi-Milano,11,389,388,23,5,20,48,12.37,99.7,si
-2026-12,22,Alessandria-Pavia-Milano,11,1021,973,64,72,34,170,17.47,95.3,si
-2026-12,23,Stradella-Pavia-Milano,11,256,255,21,5,16,42,16.47,99.6,si
+2026-12,21,Piacenza-Lodi-Milano,11,390,389,23,5,20,48,12.34,99.7,si
+2026-12,22,Alessandria-Pavia-Milano,11,1023,975,64,72,34,170,17.44,95.3,si
+2026-12,23,Stradella-Pavia-Milano,11,258,257,21,5,16,42,16.34,99.6,si
 2026-12,24,Pavia-Codogno,11,270,268,17,7,7,31,11.57,99.3,si
-2026-12,25,Alessandria-Mortara-Milano,11,469,463,38,6,28,72,15.55,98.7,si
+2026-12,25,Alessandria-Mortara-Milano,11,473,467,38,7,28,73,15.63,98.7,si
 2026-12,26,Mortara-Novara,11,90,85,3,0,8,11,12.94,94.4,si
-2026-12,27,Pavia-Torreberetti-Alessandria,11,271,267,18,2,3,23,8.61,98.5,no
-2026-12,28,Pavia-Mortara-Vercelli,11,287,283,28,7,17,52,18.37,98.6,si
+2026-12,27,Pavia-Torreberetti-Alessandria,11,272,268,18,2,3,23,8.58,98.5,no
+2026-12,28,Pavia-Mortara-Vercelli,11,288,284,28,7,17,52,18.31,98.6,si
 2026-12,29,Voghera-Piacenza,9,49,49,2,0,0,2,4.08,100.0,no
-2026-12,30,Laveno-Varese-Saronno-Milano,11,882,871,67,15,55,137,15.73,98.8,si
-2026-12,31,Como-Saronno-Milano,11,655,653,49,11,10,70,10.72,99.7,si
+2026-12,30,Laveno-Varese-Saronno-Milano,11,884,874,67,15,56,138,15.79,98.9,si
+2026-12,31,Como-Saronno-Milano,11,657,655,49,11,10,70,10.69,99.7,si
 2026-12,32,Novara-Saronno-Milano,11,353,349,25,2,19,46,13.18,98.9,si
-2026-12,33,Asso-Seveso-Milano,11,524,516,38,21,41,100,19.38,98.5,si
-2026-12,34,Brescia-Iseo-Edolo,11,662,637,28,24,26,78,12.24,96.2,si
-2026-12,35,Malpensa-Milano,11,1505,1499,93,54,28,175,11.67,99.6,si
-2026-12,36,"Saronno-Milano-Lodi (S1, S3, S12)",11,1909,1883,157,50,28,235,12.48,98.6,si
-2026-12,37,"Mariano/Camnago-Seveso-Milano (S2, S4)",11,1166,1158,110,52,33,195,16.84,99.3,si
-2026-12,39,Lecco-Carnate-Milano,11,672,669,37,14,5,56,8.37,99.6,no
-2026-12,40,Treviglio-Milano Passante-Varese,11,782,778,45,16,25,86,11.05,99.5,si
-2026-12,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",11,1326,996,61,36,7,104,10.44,75.1,si
+2026-12,33,Asso-Seveso-Milano,11,526,518,38,21,41,100,19.31,98.5,si
+2026-12,34,Brescia-Iseo-Edolo,11,664,639,28,24,26,78,12.21,96.2,si
+2026-12,35,Malpensa-Milano,11,1509,1503,93,54,28,175,11.64,99.6,si
+2026-12,36,"Saronno-Milano-Lodi (S1, S3, S12)",11,1915,1889,157,50,28,235,12.44,98.6,si
+2026-12,37,"Mariano/Camnago-Seveso-Milano (S2, S4)",11,1170,1162,110,52,34,196,16.87,99.3,si
+2026-12,39,Lecco-Carnate-Milano,11,674,671,37,14,5,56,8.35,99.6,no
+2026-12,40,Treviglio-Milano Passante-Varese,11,784,780,45,16,25,86,11.03,99.5,si
+2026-12,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",11,1331,1000,61,36,7,104,10.4,75.1,si
 2026-12,50,Milano Rogoredo-Milano Bovisa (fuori dalla tabella Trenord),1,1,1,0,0,0,0,0.0,100.0,no
-2026-12,n.d.,Direttrice non indicata,11,101,48,3,0,2,5,10.42,47.5,si
-2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),11,24029,23392,1516,531,651,2698,11.53,97.3,si
+2026-12,n.d.,Direttrice non indicata,11,103,50,3,0,2,5,10.0,48.5,si
+2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),11,24101,23462,1516,532,654,2702,11.52,97.3,si
