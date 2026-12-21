@@ -41,46 +41,46 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-11,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",21,2644,1839,37,41,12,90,4.89,69.6,no
 2026-11,n.d.,Direttrice non indicata,21,158,63,1,0,1,2,3.17,39.9,no
 2026-11,Tot,Totale servizio Trenord (abbonamento IVOL),21,48979,46774,964,992,1107,3063,6.55,95.5,no
-2026-12,01,Novara-Milano-Treviglio,14,885,870,50,18,21,89,10.23,98.3,si
-2026-12,02,Saronno-Seregno-Milano-Albairate,14,1338,1330,109,40,7,156,11.73,99.4,si
-2026-12,03,Domodossola-Gallarate-Milano,14,549,540,27,0,7,34,6.3,98.4,no
-2026-12,04,P.to Ceresio-Varese-Gallarate-Milano,14,465,460,23,4,3,30,6.52,98.9,no
+2026-12,01,Novara-Milano-Treviglio,14,887,871,50,18,21,89,10.22,98.2,si
+2026-12,02,Saronno-Seregno-Milano-Albairate,14,1342,1333,109,41,7,157,11.78,99.3,si
+2026-12,03,Domodossola-Gallarate-Milano,14,551,540,27,0,7,34,6.3,98.0,no
+2026-12,04,P.to Ceresio-Varese-Gallarate-Milano,14,466,462,23,4,3,30,6.49,99.1,no
 2026-12,05,Luino-Gallarate-Milano,14,361,353,17,2,21,40,11.33,97.8,si
-2026-12,06,Chiasso-Como-Monza-Milano,14,1377,1345,44,18,21,83,6.17,97.7,no
-2026-12,07,Tirano-Sondrio-Lecco-Milano,14,954,939,33,11,21,65,6.92,98.4,no
+2026-12,06,Chiasso-Como-Monza-Milano,14,1382,1346,44,19,21,84,6.24,97.4,no
+2026-12,07,Tirano-Sondrio-Lecco-Milano,14,956,939,33,11,21,65,6.92,98.2,no
 2026-12,08,Lecco-Molteno-Monza-Milano,13,758,750,37,3,6,46,6.13,98.9,no
-2026-12,09,Chiavenna-Colico,13,387,382,16,0,6,22,5.76,98.7,no
+2026-12,09,Chiavenna-Colico,13,388,382,16,0,6,22,5.76,98.5,no
 2026-12,10,Lecco-Molteno-Como,10,230,229,18,6,6,30,13.1,99.6,si
-2026-12,11,Lecco-Bergamo-Brescia,13,839,838,36,6,5,47,5.61,99.9,no
-2026-12,12,Bergamo-Carnate-Milano,14,510,505,12,0,11,23,4.55,99.0,no
-2026-12,13,Seregno-Carnate (fuori dalla tabella Trenord),11,307,303,28,0,2,30,9.9,98.7,no
-2026-12,14,Bergamo-Treviglio,13,410,410,20,1,6,27,6.59,100.0,no
-2026-12,15,Bergamo-Pioltello-Milano,13,512,504,20,8,16,44,8.73,98.4,no
-2026-12,16,Cremona-Treviglio,13,422,417,24,2,20,46,11.03,98.8,si
-2026-12,17,Verona-Brescia-Treviglio-Milano,14,930,918,33,8,37,78,8.5,98.7,no
+2026-12,11,Lecco-Bergamo-Brescia,13,841,838,36,6,5,47,5.61,99.6,no
+2026-12,12,Bergamo-Carnate-Milano,14,512,506,12,0,11,23,4.55,98.8,no
+2026-12,13,Seregno-Carnate (fuori dalla tabella Trenord),11,308,305,28,0,2,30,9.84,99.0,no
+2026-12,14,Bergamo-Treviglio,13,411,410,20,1,6,27,6.59,99.8,no
+2026-12,15,Bergamo-Pioltello-Milano,13,513,504,20,8,16,44,8.73,98.2,no
+2026-12,16,Cremona-Treviglio,13,423,418,24,3,20,47,11.24,98.8,si
+2026-12,17,Verona-Brescia-Treviglio-Milano,14,933,918,33,8,37,78,8.5,98.4,no
 2026-12,18,Brescia-Piadena-Parma,14,410,405,21,15,16,52,12.84,98.8,si
-2026-12,19,Brescia-Cremona,14,388,387,14,2,9,25,6.46,99.7,no
-2026-12,20,Mantova-Cremona-Lodi-Milano,14,471,458,19,3,27,49,10.7,97.2,si
-2026-12,21,Piacenza-Lodi-Milano,14,465,458,23,6,21,50,10.92,98.5,si
-2026-12,22,Alessandria-Pavia-Milano,14,1208,1151,64,77,37,178,15.46,95.3,si
-2026-12,23,Stradella-Pavia-Milano,13,307,306,21,5,19,45,14.71,99.7,si
-2026-12,24,Pavia-Codogno,14,322,319,17,7,9,33,10.34,99.1,si
-2026-12,25,Alessandria-Mortara-Milano,14,610,595,40,8,32,80,13.45,97.5,si
+2026-12,19,Brescia-Cremona,14,390,388,14,2,9,25,6.44,99.5,no
+2026-12,20,Mantova-Cremona-Lodi-Milano,14,472,458,19,3,27,49,10.7,97.0,si
+2026-12,21,Piacenza-Lodi-Milano,14,466,459,23,6,21,50,10.89,98.5,si
+2026-12,22,Alessandria-Pavia-Milano,14,1210,1152,64,77,37,178,15.45,95.2,si
+2026-12,23,Stradella-Pavia-Milano,13,308,306,21,5,19,45,14.71,99.4,si
+2026-12,24,Pavia-Codogno,14,323,319,17,7,9,33,10.34,98.8,si
+2026-12,25,Alessandria-Mortara-Milano,14,612,596,40,8,32,80,13.42,97.4,si
 2026-12,26,Mortara-Novara,12,105,98,5,0,8,13,13.27,93.3,si
-2026-12,27,Pavia-Torreberetti-Alessandria,13,325,321,18,2,4,24,7.48,98.8,no
-2026-12,28,Pavia-Mortara-Vercelli,13,345,340,28,7,18,53,15.59,98.6,si
+2026-12,27,Pavia-Torreberetti-Alessandria,13,326,321,18,2,4,24,7.48,98.5,no
+2026-12,28,Pavia-Mortara-Vercelli,13,346,340,28,7,18,53,15.59,98.3,si
 2026-12,29,Voghera-Piacenza,10,60,60,2,0,1,3,5.0,100.0,no
-2026-12,30,Laveno-Varese-Saronno-Milano,14,1052,1042,67,15,60,142,13.63,99.0,si
-2026-12,31,Como-Saronno-Milano,14,859,848,51,11,10,72,8.49,98.7,no
-2026-12,32,Novara-Saronno-Milano,13,405,398,25,2,19,46,11.56,98.3,si
-2026-12,33,Asso-Seveso-Milano,14,665,653,38,22,43,103,15.77,98.2,si
-2026-12,34,Brescia-Iseo-Edolo,14,762,735,30,26,27,83,11.29,96.5,si
-2026-12,35,Malpensa-Milano,14,1765,1748,93,66,30,189,10.81,99.0,si
-2026-12,36,"Saronno-Milano-Lodi (S1, S3, S12)",14,2196,2160,160,58,28,246,11.39,98.4,si
-2026-12,37,"Mariano/Camnago-Seveso-Milano (S2, S4)",14,1345,1334,110,55,39,204,15.29,99.2,si
-2026-12,39,Lecco-Carnate-Milano,13,749,741,37,14,5,56,7.56,98.9,no
-2026-12,40,Treviglio-Milano Passante-Varese,14,936,922,49,21,26,96,10.41,98.5,si
-2026-12,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",14,1465,1098,63,36,7,106,9.65,74.9,no
+2026-12,30,Laveno-Varese-Saronno-Milano,14,1056,1043,67,15,60,142,13.61,98.8,si
+2026-12,31,Como-Saronno-Milano,14,861,848,51,11,10,72,8.49,98.5,no
+2026-12,32,Novara-Saronno-Milano,13,406,398,25,2,19,46,11.56,98.0,si
+2026-12,33,Asso-Seveso-Milano,14,666,653,38,22,43,103,15.77,98.0,si
+2026-12,34,Brescia-Iseo-Edolo,14,765,737,30,26,27,83,11.26,96.3,si
+2026-12,35,Malpensa-Milano,14,1769,1748,93,66,30,189,10.81,98.8,si
+2026-12,36,"Saronno-Milano-Lodi (S1, S3, S12)",14,2202,2161,160,58,28,246,11.38,98.1,si
+2026-12,37,"Mariano/Camnago-Seveso-Milano (S2, S4)",14,1349,1335,110,55,39,204,15.28,99.0,si
+2026-12,39,Lecco-Carnate-Milano,13,751,742,37,14,5,56,7.55,98.8,no
+2026-12,40,Treviglio-Milano Passante-Varese,14,938,924,49,21,26,96,10.39,98.5,si
+2026-12,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",14,1470,1101,63,36,7,106,9.63,74.9,no
 2026-12,50,Milano Rogoredo-Milano Bovisa (fuori dalla tabella Trenord),1,2,2,0,0,0,0,0.0,100.0,no
 2026-12,n.d.,Direttrice non indicata,13,326,256,4,2,3,9,3.52,78.5,no
-2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),14,28777,27928,1546,587,714,2847,10.19,97.0,si
+2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),14,28851,27954,1546,590,714,2850,10.2,96.9,si
