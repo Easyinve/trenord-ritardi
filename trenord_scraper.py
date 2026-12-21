@@ -70,6 +70,7 @@ GTFS_PATH = CARTELLA / "gtfs_trenord.zip"
 # vuota a ogni esecuzione, e se il portale della Regione non risponde serve
 # comunque un orario da cui partire.
 GTFS_RISERVA = Path(__file__).resolve().parent / "riserva" / "gtfs_trenord.zip"
+ARCHIVIO = Path(__file__).resolve().parent / "archivio"
 
 PAUSA = 0.5           # secondi tra una richiesta e l'altra
 ATTESA_ARRIVO_MIN = 20  # si interroga un treno 20 minuti dopo l'arrivo previsto
@@ -205,12 +206,45 @@ def treni_del_giorno(giorno: date) -> dict[str, list[list[int]]]:
     treni: dict[str, list[list[int]]] = {}
     for trip_id, e in estremi.items():
         treni.setdefault(corse[trip_id], []).append(e)
+    if not treni:
+        # Succede quando la Regione pubblica in ritardo l'orario nuovo (a
+        # dicembre 2026 il GTFS è rimasto fermo al 12 per nove giorni). Senza
+        # un ripiego la raccolta non interrogherebbe nessun treno.
+        treni = treni_da_archivio(giorno)
+        if not treni:
+            raise SystemExit(f"Nessun treno previsto il {giorno:%d/%m/%Y}: il GTFS "
+                             "non copre questa data e nell'archivio non c'è un giorno simile.")
+        return treni  # non salvato: alla prossima esecuzione si riprova il GTFS
     if treni:
         cache.write_text(json.dumps(treni))
         for vecchio in CARTELLA.glob("treni_*.json"):  # si tengono solo gli ultimi giorni
             if vecchio.name < f"treni_{(giorno - timedelta(days=3)).isoformat()}.json":
                 vecchio.unlink()
     return treni
+
+
+def treni_da_archivio(giorno: date) -> dict[str, list[list[int]]]:
+    """Ripiego quando il GTFS non copre `giorno`: i treni dello stesso giorno
+    della settimana nelle settimane precedenti, presi dall'archivio CSV."""
+    for settimane in range(1, 6):
+        prima = giorno - timedelta(weeks=settimane)
+        f = ARCHIVIO / f"{prima.isoformat()}.csv"
+        if not f.exists():
+            continue
+        treni: dict[str, list[list[int]]] = {}
+        with open(f, newline="", encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                if not (r.get("numero") and r.get("partenza_prev") and r.get("arrivo_prev")):
+                    continue
+                p, a = _minuti(r["partenza_prev"]), _minuti(r["arrivo_prev"])
+                if a < p:  # arrivo dopo mezzanotte
+                    a += 1440
+                treni.setdefault(r["numero"], []).append([p, a])
+        if len(treni) > 1000:  # un giorno raccolto per intero
+            print(f"::warning::Il GTFS non copre il {giorno:%d/%m}: uso i {len(treni)} "
+                  f"treni del {prima:%d/%m} dall'archivio.", file=sys.stderr)
+            return treni
+    return {}
 
 
 # --------------------------------------------------------------------------
