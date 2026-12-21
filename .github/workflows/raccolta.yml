@@ -5,9 +5,14 @@ on:
     # Ogni mezz'ora (orario UTC; GitHub può partire con qualche minuto di ritardo)
     - cron: "11,41 * * * *"
   workflow_dispatch:
+    inputs:
+      giorni_avviso:
+        description: "Avvisa se l'orario scade entro N giorni (per provare l'avviso)"
+        default: "5"
 
 permissions:
   contents: write
+  issues: write   # per l'avviso sulla scadenza dell'orario
 
 # Mai due raccolte insieme: raddoppierebbero le richieste al sito
 concurrency:
@@ -33,6 +38,41 @@ jobs:
 
       - name: Raccoglie i dati
         run: python trenord_scraper.py collect --archivio archivio
+
+      # Il GTFS della Regione copre un orario alla volta: se il file nuovo non
+      # arriva qualche giorno prima della scadenza apre una issue (GitHub la
+      # notifica per email al proprietario del repository) e la chiude quando
+      # l'orario è di nuovo coperto. Una sola issue aperta alla volta.
+      - name: Controlla la scadenza dell'orario
+        id: copertura
+        if: always()
+        continue-on-error: true
+        run: python trenord_scraper.py copertura --giorni "${{ inputs.giorni_avviso || 5 }}" >> "$GITHUB_OUTPUT"
+
+      - name: Avvisa o chiude l'avviso
+        if: always() && steps.copertura.outcome == 'success'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AVVISO: ${{ steps.copertura.outputs.avviso }}
+          SCADENZA: ${{ steps.copertura.outputs.scadenza }}
+          RESTANO: ${{ steps.copertura.outputs.restano }}
+        run: |
+          aperte=$(gh issue list --state open --search "Orario GTFS in:title" --json number --jq '.[].number')
+          if [ "$AVVISO" = "si" ] && [ -z "$aperte" ]; then
+            if [ "$RESTANO" -lt 0 ]; then
+              stato="è scaduto il $SCADENZA: la raccolta usa i treni della settimana precedente presi dall'archivio, e perde quelli che hanno cambiato numero o orario."
+            else
+              stato="vale fino al $SCADENZA e la Regione non ha ancora pubblicato quello successivo."
+            fi
+            gh issue create --title "Orario GTFS: scade il $SCADENZA" --body "L'orario dei treni scaricato dal [portale della Regione](https://www.dati.lombardia.it/d/3z4k-mxz9) $stato
+
+          Non serve fare niente: lo script riprova a ogni esecuzione e questa issue si chiude da sola quando arriva l'orario nuovo. Se resta aperta a lungo, conviene controllare il portale."
+          elif [ "$AVVISO" = "no" ]; then
+            for n in $aperte; do
+              gh issue close "$n" --comment "Orario aggiornato: ora vale fino al $SCADENZA."
+            done
+          fi
 
       - name: Salva i dati nel repository
         if: always()

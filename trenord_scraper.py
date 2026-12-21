@@ -223,6 +223,29 @@ def treni_del_giorno(giorno: date) -> dict[str, list[list[int]]]:
     return treni
 
 
+def scadenza_gtfs() -> date:
+    """Ultimo giorno coperto dall'orario GTFS disponibile."""
+    with zipfile.ZipFile(scarica_gtfs()) as z, z.open("calendar_dates.txt") as f:
+        ultimo = max(
+            r["date"] for r in csv.DictReader(io.TextIOWrapper(f, "utf-8-sig"))
+            if r["exception_type"] == "1"
+        )
+    return datetime.strptime(ultimo, "%Y%m%d").date()
+
+
+def copertura(giorni: int) -> None:
+    """Righe chiave=valore per GitHub Actions: scadenza dell'orario e se avvisare.
+
+    Il cambio d'orario di dicembre arriva ogni anno, e la Regione può
+    pubblicare il file nuovo in ritardo: meglio saperlo qualche giorno prima.
+    """
+    scade = scadenza_gtfs()
+    restano = (scade - adesso().date()).days
+    print(f"scadenza={scade:%d/%m/%Y}")
+    print(f"restano={restano}")
+    print(f"avviso={'si' if restano < giorni else 'no'}")
+
+
 def treni_da_archivio(giorno: date) -> dict[str, list[list[int]]]:
     """Ripiego quando il GTFS non copre `giorno`: i treni dello stesso giorno
     della settimana nelle settimane precedenti, presi dall'archivio CSV."""
@@ -824,6 +847,9 @@ def main() -> None:
     m.add_argument("--mese", default=adesso().strftime("%Y-%m"), help="mese AAAA-MM (default quello in corso)")
     m.add_argument("--archivio", type=Path, metavar="CARTELLA", help="carica prima i CSV di questa cartella")
 
+    k = sub.add_parser("copertura", help="fino a quando vale l'orario GTFS (per l'avviso su GitHub)")
+    k.add_argument("--giorni", type=int, default=5, help="avvisa se restano meno di N giorni (default 5)")
+
     a = p.parse_args()
     if a.comando == "collect":
         try:
@@ -834,6 +860,8 @@ def main() -> None:
         watch(a.every)
     elif a.comando == "mensile":
         stampa_mensile(a.mese, a.archivio)
+    elif a.comando == "copertura":
+        copertura(a.giorni)
     else:
         report(a.date, a.soglia, a.csv, a.days, a.archivio)
 
