@@ -1,0 +1,2 @@
+data,codice,numero,linea,categoria,direttrice,origine,destinazione,partenza_prev,arrivo_prev,stato,cancellato,fermate,fermate_cancellate,ritardo,ritardo_max,arrivato,ha_dati,avvisi,primo_rilevamento,ultimo_rilevamento
+2026-12-23,124582,24582,S5,S5,D027,TREVIGLIO,GALLARATE,22:40:00,00:23:00,A,0,19,0,0,3,1,1,,2026-12-23T00:31:16+01:00,2026-12-23T00:31:16+01:00
