@@ -1,0 +1,2 @@
+data,codice,numero,linea,categoria,direttrice,origine,destinazione,partenza_prev,arrivo_prev,stato,cancellato,fermate,fermate_cancellate,ritardo,ritardo_max,arrivato,ha_dati,avvisi,primo_rilevamento,ultimo_rilevamento
+2026-12-24,1900790,790,S4,S4,D036,CAMNAGO-LENTATE,MILANO CADORNA,22:50:00,23:37:00,A,0,8,0,4,5,1,1,,2026-12-24T00:01:29+01:00,2026-12-24T00:01:29+01:00
