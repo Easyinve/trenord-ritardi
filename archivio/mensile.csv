@@ -57,7 +57,7 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-12,14,Bergamo-Treviglio,14,464,463,20,2,6,28,6.05,99.8,no
 2026-12,15,Bergamo-Pioltello-Milano,15,593,589,21,10,18,49,8.32,99.3,no
 2026-12,16,Cremona-Treviglio,14,478,473,24,3,22,49,10.36,99.0,si
-2026-12,17,Verona-Brescia-Treviglio-Milano,16,1055,1041,34,9,41,84,8.07,98.7,no
+2026-12,17,Verona-Brescia-Treviglio-Milano,16,1056,1042,34,9,41,84,8.06,98.7,no
 2026-12,18,Brescia-Piadena-Parma,15,465,460,21,15,17,53,11.52,98.9,si
 2026-12,19,Brescia-Cremona,15,441,441,14,2,10,26,5.9,100.0,no
 2026-12,20,Mantova-Cremona-Lodi-Milano,15,536,521,19,3,32,54,10.36,97.2,si
@@ -83,4 +83,4 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-12,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",16,1681,1255,63,36,7,106,8.45,74.7,no
 2026-12,50,Milano Rogoredo-Milano Bovisa (fuori dalla tabella Trenord),1,2,2,0,0,0,0,0.0,100.0,no
 2026-12,n.d.,Direttrice non indicata,13,326,256,4,2,3,9,3.52,78.5,no
-2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),16,32810,31867,1624,681,805,3110,9.76,97.1,no
+2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),16,32811,31868,1624,681,805,3110,9.76,97.1,no
