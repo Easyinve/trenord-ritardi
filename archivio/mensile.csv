@@ -76,11 +76,11 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-12,33,Asso-Seveso-Milano,16,813,799,40,24,53,117,14.64,98.3,si
 2026-12,34,Brescia-Iseo-Edolo,16,936,906,30,32,38,100,11.04,96.8,si
 2026-12,35,Malpensa-Milano,17,2163,2138,93,80,34,207,9.68,98.8,no
-2026-12,36,"Saronno-Milano-Lodi (S1, S3, S12)",17,2754,2704,164,65,35,264,9.76,98.2,no
+2026-12,36,"Saronno-Milano-Lodi (S1, S3, S12)",17,2756,2704,164,65,35,264,9.76,98.1,no
 2026-12,37,"Mariano/Camnago-Seveso-Milano (S2, S4)",17,1700,1685,116,78,45,239,14.18,99.1,si
 2026-12,39,Lecco-Carnate-Milano,16,946,932,37,16,5,58,6.22,98.5,no
 2026-12,40,Treviglio-Milano Passante-Varese,17,1146,1123,52,30,33,115,10.24,98.0,si
 2026-12,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",17,1819,1352,63,36,8,107,7.91,74.3,no
 2026-12,50,Milano Rogoredo-Milano Bovisa (fuori dalla tabella Trenord),1,2,2,0,0,0,0,0.0,100.0,no
 2026-12,n.d.,Direttrice non indicata,14,333,263,4,2,3,9,3.42,79.0,no
-2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),17,35365,34298,1634,730,847,3211,9.36,97.0,no
+2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),17,35367,34298,1634,730,847,3211,9.36,97.0,no
