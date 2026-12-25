@@ -1,0 +1,2 @@
+data,codice,numero,linea,categoria,direttrice,origine,destinazione,partenza_prev,arrivo_prev,stato,cancellato,fermate,fermate_cancellate,ritardo,ritardo_max,arrivato,ha_dati,avvisi,primo_rilevamento,ultimo_rilevamento
+2026-12-26,1910078,10078,R22,REG,D034,Varese Nord,MILANO CADORNA,19:20:00,20:24:00,,0,15,0,,,0,0,,2026-12-26T00:31:24+01:00,2026-12-26T00:31:24+01:00
