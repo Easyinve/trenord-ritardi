@@ -75,7 +75,7 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-12,32,Novara-Saronno-Milano,18,586,580,26,2,22,50,8.62,99.0,no
 2026-12,33,Asso-Seveso-Milano,19,909,894,40,24,54,118,13.2,98.3,si
 2026-12,34,Brescia-Iseo-Edolo,19,1137,1092,36,33,41,110,10.07,96.0,si
-2026-12,35,Malpensa-Milano,20,2615,2584,97,86,41,224,8.67,98.8,no
+2026-12,35,Malpensa-Milano,20,2616,2584,97,86,41,224,8.67,98.8,no
 2026-12,36,"Saronno-Milano-Lodi (S1, S3, S12)",20,3166,3112,168,66,36,270,8.68,98.3,no
 2026-12,37,"Mariano/Camnago-Seveso-Milano (S2, S4)",20,1891,1870,118,80,48,246,13.16,98.9,si
 2026-12,39,Lecco-Carnate-Milano,18,1089,1070,39,18,5,62,5.79,98.3,no
@@ -83,4 +83,4 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-12,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",20,2168,1590,65,36,10,111,6.98,73.3,no
 2026-12,50,Milano Rogoredo-Milano Bovisa (fuori dalla tabella Trenord),1,2,2,0,0,0,0,0.0,100.0,no
 2026-12,n.d.,Direttrice non indicata,14,333,263,4,2,3,9,3.42,79.0,no
-2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),20,41085,39775,1682,784,902,3368,8.47,96.8,no
+2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),20,41086,39775,1682,784,902,3368,8.47,96.8,no
