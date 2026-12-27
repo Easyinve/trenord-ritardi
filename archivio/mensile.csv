@@ -46,7 +46,7 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-12,03,Domodossola-Gallarate-Milano,19,801,788,27,0,7,34,4.31,98.4,no
 2026-12,04,P.to Ceresio-Varese-Gallarate-Milano,19,671,667,23,5,4,32,4.8,99.4,no
 2026-12,05,Luino-Gallarate-Milano,19,526,465,47,4,24,75,16.13,88.4,si
-2026-12,06,Chiasso-Como-Monza-Milano,20,1997,1946,44,28,24,96,4.93,97.4,no
+2026-12,06,Chiasso-Como-Monza-Milano,20,1998,1947,44,28,24,96,4.93,97.4,no
 2026-12,07,Tirano-Sondrio-Lecco-Milano,19,1354,1337,35,13,22,70,5.24,98.7,no
 2026-12,08,Lecco-Molteno-Monza-Milano,18,1075,1067,37,3,7,47,4.4,99.3,no
 2026-12,09,Chiavenna-Colico,18,558,549,18,19,6,43,7.83,98.4,no
@@ -76,11 +76,11 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-12,33,Asso-Seveso-Milano,19,909,894,40,24,54,118,13.2,98.3,si
 2026-12,34,Brescia-Iseo-Edolo,19,1137,1092,36,33,41,110,10.07,96.0,si
 2026-12,35,Malpensa-Milano,20,2615,2584,97,86,41,224,8.67,98.8,no
-2026-12,36,"Saronno-Milano-Lodi (S1, S3, S12)",20,3165,3111,168,66,36,270,8.68,98.3,no
-2026-12,37,"Mariano/Camnago-Seveso-Milano (S2, S4)",20,1889,1868,118,80,48,246,13.17,98.9,si
+2026-12,36,"Saronno-Milano-Lodi (S1, S3, S12)",20,3166,3112,168,66,36,270,8.68,98.3,no
+2026-12,37,"Mariano/Camnago-Seveso-Milano (S2, S4)",20,1891,1870,118,80,48,246,13.16,98.9,si
 2026-12,39,Lecco-Carnate-Milano,18,1089,1070,39,18,5,62,5.79,98.3,no
 2026-12,40,Treviglio-Milano Passante-Varese,20,1378,1348,54,34,33,121,8.98,97.8,no
 2026-12,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",20,2168,1590,65,36,10,111,6.98,73.3,no
 2026-12,50,Milano Rogoredo-Milano Bovisa (fuori dalla tabella Trenord),1,2,2,0,0,0,0,0.0,100.0,no
 2026-12,n.d.,Direttrice non indicata,14,333,263,4,2,3,9,3.42,79.0,no
-2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),20,41081,39771,1682,784,902,3368,8.47,96.8,no
+2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),20,41085,39775,1682,784,902,3368,8.47,96.8,no
