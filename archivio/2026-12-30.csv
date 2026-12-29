@@ -1,0 +1,2 @@
+data,codice,numero,linea,categoria,direttrice,origine,destinazione,partenza_prev,arrivo_prev,stato,cancellato,fermate,fermate_cancellate,ritardo,ritardo_max,arrivato,ha_dati,avvisi,primo_rilevamento,ultimo_rilevamento
+2026-12-30,102344,2344,RE_13,RE,D019,NOVI LIGURE,MILANO GRECO PIRELLI,20:40:00,22:15:00,A,0,10,0,7,26,1,1,,2026-12-30T00:01:42+01:00,2026-12-30T00:01:42+01:00
