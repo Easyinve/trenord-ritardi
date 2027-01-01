@@ -84,42 +84,42 @@ mese,cod_dir,direttrice,giorni,corse,rilevate,soppresse,soppresse_in_parte,ritar
 2026-12,50,Milano Rogoredo-Milano Bovisa (fuori dalla tabella Trenord),1,2,2,0,0,0,0,0.0,100.0,no
 2026-12,n.d.,Direttrice non indicata,18,372,301,4,4,3,11,3.65,80.9,no
 2026-12,Tot,Totale servizio Trenord (abbonamento IVOL),24,51181,49433,1771,871,1002,3644,7.37,96.6,no
-2027-01,01,Novara-Milano-Treviglio,1,40,40,0,0,1,1,2.5,100.0,no
-2027-01,02,Saronno-Seregno-Milano-Albairate,1,41,36,0,0,0,0,0.0,87.8,no
-2027-01,03,Domodossola-Gallarate-Milano,1,21,21,5,8,1,14,66.67,100.0,si
-2027-01,04,P.to Ceresio-Varese-Gallarate-Milano,1,20,19,0,0,0,0,0.0,95.0,no
-2027-01,05,Luino-Gallarate-Milano,1,13,11,0,0,0,0,0.0,84.6,no
-2027-01,06,Chiasso-Como-Monza-Milano,1,63,59,0,0,0,0,0.0,93.7,no
-2027-01,07,Tirano-Sondrio-Lecco-Milano,1,34,30,0,0,0,0,0.0,88.2,no
-2027-01,08,Lecco-Molteno-Monza-Milano,1,22,20,0,0,0,0,0.0,90.9,no
-2027-01,09,Chiavenna-Colico,1,18,18,0,0,0,0,0.0,100.0,no
-2027-01,11,Lecco-Bergamo-Brescia,1,37,36,0,0,0,0,0.0,97.3,no
+2027-01,01,Novara-Milano-Treviglio,1,42,40,0,0,1,1,2.5,95.2,no
+2027-01,02,Saronno-Seregno-Milano-Albairate,1,43,36,0,0,0,0,0.0,83.7,no
+2027-01,03,Domodossola-Gallarate-Milano,1,23,21,5,8,1,14,66.67,91.3,si
+2027-01,04,P.to Ceresio-Varese-Gallarate-Milano,1,21,19,0,0,0,0,0.0,90.5,no
+2027-01,05,Luino-Gallarate-Milano,1,14,12,0,0,0,0,0.0,85.7,no
+2027-01,06,Chiasso-Como-Monza-Milano,1,65,62,0,0,0,0,0.0,95.4,no
+2027-01,07,Tirano-Sondrio-Lecco-Milano,1,35,32,0,0,0,0,0.0,91.4,no
+2027-01,08,Lecco-Molteno-Monza-Milano,1,26,22,0,0,0,0,0.0,84.6,no
+2027-01,09,Chiavenna-Colico,1,19,18,0,0,0,0,0.0,94.7,no
+2027-01,11,Lecco-Bergamo-Brescia,1,40,38,0,0,0,0,0.0,95.0,no
 2027-01,12,Bergamo-Carnate-Milano,1,21,20,0,0,1,1,5.0,95.2,no
-2027-01,14,Bergamo-Treviglio,1,20,17,1,0,0,1,5.88,85.0,no
+2027-01,14,Bergamo-Treviglio,1,21,18,1,0,0,1,5.56,85.7,no
 2027-01,15,Bergamo-Pioltello-Milano,1,1,1,0,0,0,0,0.0,100.0,no
-2027-01,16,Cremona-Treviglio,1,19,18,0,0,0,0,0.0,94.7,no
-2027-01,17,Verona-Brescia-Treviglio-Milano,1,36,34,0,0,1,1,2.94,94.4,no
-2027-01,18,Brescia-Piadena-Parma,1,10,9,0,0,0,0,0.0,90.0,no
-2027-01,19,Brescia-Cremona,1,9,7,0,0,0,0,0.0,77.8,no
-2027-01,20,Mantova-Cremona-Lodi-Milano,1,14,13,0,0,0,0,0.0,92.9,no
-2027-01,21,Piacenza-Lodi-Milano,1,14,13,0,0,0,0,0.0,92.9,no
-2027-01,22,Alessandria-Pavia-Milano,1,56,53,0,0,0,0,0.0,94.6,no
-2027-01,23,Stradella-Pavia-Milano,1,10,8,0,0,0,0,0.0,80.0,no
+2027-01,16,Cremona-Treviglio,1,20,18,0,0,0,0,0.0,90.0,no
+2027-01,17,Verona-Brescia-Treviglio-Milano,1,37,34,0,0,1,1,2.94,91.9,no
+2027-01,18,Brescia-Piadena-Parma,1,11,11,0,0,0,0,0.0,100.0,no
+2027-01,19,Brescia-Cremona,1,9,8,0,0,0,0,0.0,88.9,no
+2027-01,20,Mantova-Cremona-Lodi-Milano,1,15,14,0,0,0,0,0.0,93.3,no
+2027-01,21,Piacenza-Lodi-Milano,1,15,14,0,0,0,0,0.0,93.3,no
+2027-01,22,Alessandria-Pavia-Milano,1,58,56,0,0,0,0,0.0,96.6,no
+2027-01,23,Stradella-Pavia-Milano,1,11,10,0,0,0,0,0.0,90.9,no
 2027-01,24,Pavia-Codogno,1,9,8,0,0,0,0,0.0,88.9,no
 2027-01,25,Alessandria-Mortara-Milano,1,19,17,0,0,1,1,5.88,89.5,no
 2027-01,26,Mortara-Novara,1,2,2,0,0,1,1,50.0,100.0,si
 2027-01,27,Pavia-Torreberetti-Alessandria,1,10,9,0,0,0,0,0.0,90.0,no
-2027-01,28,Pavia-Mortara-Vercelli,1,8,7,0,0,0,0,0.0,87.5,no
-2027-01,30,Laveno-Varese-Saronno-Milano,1,30,30,1,5,0,6,20.0,100.0,si
-2027-01,31,Como-Saronno-Milano,1,22,20,0,0,0,0,0.0,90.9,no
-2027-01,32,Novara-Saronno-Milano,1,17,16,0,0,1,1,6.25,94.1,no
-2027-01,33,Asso-Seveso-Milano,1,19,17,0,0,0,0,0.0,89.5,no
-2027-01,34,Brescia-Iseo-Edolo,1,37,31,0,1,0,1,3.23,83.8,no
-2027-01,35,Malpensa-Milano,1,87,81,6,20,1,27,33.33,93.1,si
-2027-01,36,"Saronno-Milano-Lodi (S1, S3, S12)",1,81,72,0,0,1,1,1.39,88.9,no
-2027-01,37,"Mariano/Camnago-Seveso-Milano (S2, S4)",1,37,36,0,0,0,0,0.0,97.3,no
-2027-01,39,Lecco-Carnate-Milano,1,20,19,0,0,0,0,0.0,95.0,no
-2027-01,40,Treviglio-Milano Passante-Varese,1,42,41,3,1,0,4,9.76,97.6,no
-2027-01,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",1,62,38,0,0,0,0,0.0,61.3,no
-2027-01,n.d.,Direttrice non indicata,1,23,23,2,0,0,2,8.7,100.0,no
-2027-01,Tot,Totale servizio Trenord (abbonamento IVOL),1,1044,950,18,35,9,62,6.53,91.0,no
+2027-01,28,Pavia-Mortara-Vercelli,1,9,7,0,0,0,0,0.0,77.8,no
+2027-01,30,Laveno-Varese-Saronno-Milano,1,32,31,1,5,0,6,19.35,96.9,si
+2027-01,31,Como-Saronno-Milano,1,23,20,0,0,0,0,0.0,87.0,no
+2027-01,32,Novara-Saronno-Milano,1,18,17,0,0,1,1,5.88,94.4,no
+2027-01,33,Asso-Seveso-Milano,1,20,17,0,0,0,0,0.0,85.0,no
+2027-01,34,Brescia-Iseo-Edolo,1,38,33,0,1,0,1,3.03,86.8,no
+2027-01,35,Malpensa-Milano,1,91,86,6,20,1,27,31.4,94.5,si
+2027-01,36,"Saronno-Milano-Lodi (S1, S3, S12)",1,85,75,0,0,1,1,1.33,88.2,no
+2027-01,37,"Mariano/Camnago-Seveso-Milano (S2, S4)",1,39,36,0,0,0,0,0.0,92.3,no
+2027-01,39,Lecco-Carnate-Milano,1,22,21,0,0,0,0,0.0,95.5,no
+2027-01,40,Treviglio-Milano Passante-Varese,1,44,42,3,2,0,5,11.9,95.5,si
+2027-01,42,"Malpensa-Varese-Mendrisio-Como (S10, S40, S50)",1,65,41,0,0,0,0,0.0,63.1,no
+2027-01,n.d.,Direttrice non indicata,1,25,25,2,0,0,2,8.0,100.0,no
+2027-01,Tot,Totale servizio Trenord (abbonamento IVOL),1,1098,991,18,36,9,63,6.36,90.3,no
